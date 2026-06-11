@@ -35,7 +35,6 @@
 - Numpy
   
 ### Tools
-- Git
 - GitHub
 - VS Code
 - Jupyter Notebook
